@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "workflow_type": "single_agent",
+  "agents_created": 1,
+  "agents": [
+    {
+      "name": "Knowledge Search Agent",
+      "agent_id": "6964beaac57d451439d563e2",
+      "status": "active",
+      "has_response_schema": true,
+      "schema_tested": true
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "name": "PDF Documents Knowledge Base",
+      "rag_id": "6964be98ee18986913061452",
+      "rag_name": "pdfdocumentsknowledgebase4d6x",
+      "status": "ready"
+    }
+  ],
+  "last_updated": "2026-01-12T00:00:00Z"
+}

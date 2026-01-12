@@ -1,0 +1,56 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "6964beaac57d451439d563e2",
+  "agent_purpose": "research",
+  "description": "Returns answers with source citations from PDF documents, including confidence scores and related topics",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "found_in_knowledge_base": "boolean",
+      "related_topics": [
+        "any"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "No relevant information about the key findings on artificial intelligence was found in the knowledge base provided.",
+      "sources": [],
+      "confidence": 0.0,
+      "found_in_knowledge_base": false,
+      "related_topics": []
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-16T17:50:28Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-12T09:29:11.152375",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "No relevant information about the key findings on artificial intelligence was found in the knowledge base provided.",
+      "sources": [],
+      "confidence": 0.0,
+      "found_in_knowledge_base": false,
+      "related_topics": []
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-16T17:50:28Z"
+    }
+  },
+  "test_passed": true
+}

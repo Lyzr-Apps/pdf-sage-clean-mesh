@@ -1,0 +1,24 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "6964beaac57d451439d563e2",
+  "test_message": "What are the key findings about artificial intelligence?",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-12T09:29:11.151425",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "answer": "No relevant information about the key findings on artificial intelligence was found in the knowledge base provided.",
+      "sources": [],
+      "confidence": 0.0,
+      "found_in_knowledge_base": false,
+      "related_topics": []
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-16T17:50:28Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"answer\": \"No relevant information about the key findings on artificial intelligence was found in the knowledge base provided.\",\n    \"sources\": [],\n    \"confidence\": 0.0,\n    \"found_in_knowledge_base\": false,\n    \"related_topics\": []\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2024-06-16T17:50:28Z\"\n  }\n}"
+}
